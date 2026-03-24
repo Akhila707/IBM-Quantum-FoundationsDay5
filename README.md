@@ -13,16 +13,14 @@
 
 <br/>
 
-```
-  ╔══════════════════════════════════════════════════════════════╗
-  ║                                                              ║
-  ║        0 ── 1                                               ║
-  ║        │    │    →   {0,2} vs {1,3}   →   cut = 4          ║
-  ║        3 ── 2                                               ║
-  ║                                                              ║
-  ║   QAOA found the optimal partition in one layer.            ║
-  ║                                                              ║
-  ╚══════════════════════════════════════════════════════════════╝
+``                                                               
+           0 ── 1                                               
+           │    │    →   {0,2} vs {1,3}   →   cut = 4          
+           3 ── 2                                               
+                                                                
+      QAOA found the optimal partition in one layer.            
+                                                                
+ 
 ```
 
 <div align="center">
@@ -233,7 +231,6 @@ Day 06  ──  ⬡   Quantum Error Mitigation · noise models · ZNE
 Day 07  ──  ·   Run all experiments on real IBM hardware
 ·
 ·
-Day 20  ──  ·   Final push · 50+ applications · LinkedIn article
 ```
 
 ---

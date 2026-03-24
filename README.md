@@ -35,13 +35,13 @@ This notebook implements **QAOA — Quantum Approximate Optimization Algorithm**
 
 QAOA is a hybrid quantum-classical algorithm. The quantum computer explores candidate solutions in superposition. A classical optimizer tunes the circuit parameters to amplify the best ones.
 
-| Component | Role |
-|-----------|------|
+| Component                | Role |
+|--------------------------|------|
 | Graph (4 nodes, 4 edges) | The problem to solve |
-| Cost layer (γ) | Encodes graph structure into the circuit |
-| Mixer layer (β) | Explores all possible partitions |
-| COBYLA optimizer | Tunes γ and β to maximize the cut |
-| AerSimulator | Local simulation — 1000 shots per evaluation |
+| Cost layer (γ)           | Encodes graph structure into the circuit |
+| Mixer layer (β)          | Explores all possible partitions |
+| COBYLA optimizer         | Tunes γ and β to maximize the cut |
+| AerSimulator             | Local simulation — 1000 shots per evaluation |
 
 ---
 
@@ -161,19 +161,6 @@ Optimal solutions dominate: 548 / 1000 shots
 `0101` and `1010` are mirror images of the same partition — group {0,2} vs {1,3} — both cut all 4 edges.
 
 ---
-
-## QAOA vs VQE
-
-Both algorithms share the same hybrid loop. The difference is in what they optimize.
-
-| | VQE | QAOA |
-|--|-----|------|
-| Problem type | Quantum chemistry | Combinatorial optimization |
-| What we minimize | Molecular energy | Negative cut value |
-| Ansatz | Arbitrary parameterized circuit | Fixed cost + mixer structure |
-| Application | Drug discovery · materials | Logistics · scheduling · finance |
-| Output | Ground state energy | Optimal discrete partition |
-
 ---
 
 ## Tech Stack
